@@ -1,0 +1,127 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "date_": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "format": "date-time"
+    },
+    "campaigns_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "ad_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "ad_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "ad_type": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "landing_page": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "media_id": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "media": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "impressions": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "viewable_impressions": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "clicks": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "calls": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "actions": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "revenue": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "actions_cost": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "cpc_cost": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "click_cost": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "client_cost": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "total_cost": {
+      "type": [
+        "null",
+        "number"
+      ]
+    },
+    "cpc": {
+      "type": [
+        "null",
+        "string"
+      ]
+    }
+  }
+}

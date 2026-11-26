@@ -32,6 +32,21 @@ STREAMS = {
         'key_properties': ['id'],
         'replication_method': 'FULL_TABLE',
         'children': {
+            'performance_by_ad_media_date': {
+                'path': 'Reports/adv_performance_by_ad_media_date',
+                'data_key': 'Records',
+                'params': {
+                    'SUBAID': '<parent_id>',
+                    'START_DATE': '<last_datetime>',
+                    'END_DATE': '<current_datetime>',
+                },
+                'key_properties': ['date_', 'media_id'],
+                'replication_method': 'INCREMENTAL',
+                'replication_keys': ['date_'],
+                'bookmark_type': 'datetime',
+                'lookback_days': 90,
+                'parent': 'campaigns'
+            },
             'actions': {
                 'path': 'Actions',
                 'data_key': 'Actions',

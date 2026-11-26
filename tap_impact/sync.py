@@ -192,6 +192,13 @@ def sync_endpoint(client,
             LOGGER.warning('Last datetime {} is older than 3 years, setting to default date {} for actions and action_updates'.format(last_datetime, default_date_str))
             last_datetime = default_date_str
 
+        lookback_days = endpoint_config.get('lookback_days')
+        if lookback_days:
+            lookback_days = int(config.get('report_lookback_days', lookback_days))
+            lookback_dt = max(last_datetime_dt - timedelta(days=lookback_days), to_utc_datetime(start_date))
+            last_datetime = lookback_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
+            LOGGER.info('Stream {}: re-pulling from {} ({} day lookback)'.format(stream_name, last_datetime, lookback_days))
+
         max_bookmark_value = last_datetime
 
         if isinstance(max_bookmark_value, str):
