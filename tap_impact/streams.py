@@ -59,6 +59,9 @@ STREAMS = {
                 'replication_method': 'INCREMENTAL',
                 'replication_keys': ['event_date'],
                 'bookmark_type': 'datetime',
+                # actions change after their event date (pending -> approved /
+                # reversed, payout revised): re-pull 90 days on every run
+                'lookback_days': 90,
                 'parent': 'campaigns'
             },
             'action_inquiries': {
